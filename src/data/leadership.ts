@@ -2,6 +2,13 @@ import type { LeadershipEntry } from "./types";
 
 export const leadership: LeadershipEntry[] = [
   {
+    role: "Student Grievance Redressal Committee (SGRC) Member",
+    organization: "Bharati Vidyapeeth's College of Engineering, New Delhi",
+    period: "Sep 2026 - Present",
+    description:
+      "Facilitate communication between students and the committee and assist in addressing student grievances and concerns.",
+  },
+  {
     role: "Social Media & Publicity Head",
     organization: "EduMinerva Society",
     period: "2025",

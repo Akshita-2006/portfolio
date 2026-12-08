@@ -17,9 +17,9 @@ export const achievements: AchievementEntry[] = [
       "Secured 3rd position in the QuantumSpark Ideathon.for developing an innovative photonics-based cloud seeding solution using quantum dots and optical sensing technologies.",
   },
   {
-    title: "400+ DSA Problems Solved",
+    title: "500+ DSA Problems Solved",
     description:
-      "Solved 400+ data structures and algorithms problems across competitive programming platforms.",
+      "Solved 500+ data structures and algorithms problems across competitive programming platforms.",
   },
   {
     title: "LeetCode Rating: 1901 — Knight",

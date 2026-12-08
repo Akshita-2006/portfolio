@@ -7,11 +7,11 @@ export const skills: SkillCategory[] = [
   },
   {
     category: "Frontend",
-    items: ["React.js", "React Router", "TanStack Query", "Zustand", "HTML5", "CSS3", "Tailwind CSS"],
+    items: ["React.js", "React Router", "TanStack Query", "Zustand", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express.js", "Flask", "REST APIs", "JWT", "bcrypt", "Zod", "Socket.io"],
+    items: ["Node.js", "Express.js", "Flask", "REST APIs", "API Integration", "JWT", "RBAC", "bcrypt", "Zod", "Socket.io"],
   },
   {
     category: "Databases & Cloud",
@@ -19,10 +19,10 @@ export const skills: SkillCategory[] = [
   },
   {
     category: "Core CS & Tools",
-    items: ["DSA", "OOP", "DBMS", "Operating Systems", "Computer Networks", "Git", "GitHub"],
+    items: ["DSA", "OOP", "Design Patterns", "DBMS", "Operating Systems", "Computer Networks", "Git", "GitHub"],
   },
   {
     category: "AI/ML & Data",
-    items: ["NumPy", "Pandas", "Scikit-learn", "XGBoost", "OpenCV", "PyTorch", "TensorFlow", "GeoPandas"],
+    items: ["NumPy", "Pandas", "Scikit-learn", "XGBoost", "OpenCV", "PyTorch", "TensorFlow", "GeoPandas", "Plotly", "MLP", "LSTM", "GRU"],
   },
 ];
